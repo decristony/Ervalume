@@ -1,0 +1,855 @@
+{
+ "regions": [
+  {
+   "id": "reg_01MAYQRG01E0A0EGPR86RTYAFN",
+   "name": "Brasil",
+   "currency_code": "brl",
+   "countries": [
+    {
+     "iso_2": "br"
+    }
+   ]
+  }
+ ],
+ "products": [
+  {
+   "id": "prod_01MAYR8REQ04H0QTJQVXS1QPMC",
+   "handle": "gel-limpeza",
+   "title": "Gel de limpeza",
+   "subtitle": null,
+   "description": "Gel leve para limpar o rosto de manhã e à noite.\n\nFrasco de 150 ml.",
+   "thumbnail": "/fotos/01_1440.webp",
+   "material": null,
+   "created_at": "2026-12-28T16:38:19.358Z",
+   "collection_id": null,
+   "tags": [],
+   "images": [
+    {
+     "id": "img_01MB1T7W0REPZ5B8S9B2SEGNBP",
+     "url": "/fotos/01_1440.webp",
+     "rank": 0
+    }
+   ],
+   "options": [
+    {
+     "id": "opt_01MAYR8REQPN5ZGBNVDEWT96HC",
+     "title": "Tamanho",
+     "values": [
+      {
+       "value": "150 ml"
+      }
+     ]
+    }
+   ],
+   "categories": [
+    {
+     "id": "pcat_01MAYR8R2YENS06VP9VT7JAF0Y",
+     "name": "Limpeza",
+     "handle": "limpeza"
+    }
+   ],
+   "variants": [
+    {
+     "id": "variant_01MAYR8RP6RQYTH7FASWKB3T3Z",
+     "title": "150 ml",
+     "sku": "ERV-GEL-LIMPEZA",
+     "manage_inventory": true,
+     "allow_backorder": false,
+     "inventory_quantity": 12,
+     "options": [
+      {
+       "option_id": "opt_01MAYR8REQPN5ZGBNVDEWT96HC",
+       "value": "150 ml"
+      }
+     ],
+     "images": [
+      {
+       "url": "/fotos/01_1440.webp"
+      }
+     ],
+     "calculated_price": {
+      "calculated_amount": 79,
+      "original_amount": 79,
+      "currency_code": "brl"
+     }
+    }
+   ]
+  },
+  {
+   "id": "prod_01MAYR8REQ38JXJBJDQC339B5C",
+   "handle": "creme-noturno",
+   "title": "Creme noturno",
+   "subtitle": null,
+   "description": "Creme de textura cremosa para usar à noite.\n\nPote de 50 g.",
+   "thumbnail": "/fotos/02_1440.webp",
+   "material": null,
+   "created_at": "2026-12-28T16:38:19.359Z",
+   "collection_id": null,
+   "tags": [],
+   "images": [
+    {
+     "id": "img_01MB1T7WRXZKMR8AY4MNY5VXHM",
+     "url": "/fotos/02_1440.webp",
+     "rank": 0
+    }
+   ],
+   "options": [
+    {
+     "id": "opt_01MAYR8REQ7H0C7QK95RD333J6",
+     "title": "Tamanho",
+     "values": [
+      {
+       "value": "50 g"
+      }
+     ]
+    }
+   ],
+   "categories": [
+    {
+     "id": "pcat_01MAYR8R6517PKZ4BTFDMPX99N",
+     "name": "Hidratação",
+     "handle": "hidratacao"
+    }
+   ],
+   "variants": [
+    {
+     "id": "variant_01MAYR8RP7T4MP61DW6AMWYTZ6",
+     "title": "50 g",
+     "sku": "ERV-CREME-NOTURNO",
+     "manage_inventory": true,
+     "allow_backorder": false,
+     "inventory_quantity": 5,
+     "options": [
+      {
+       "option_id": "opt_01MAYR8REQ7H0C7QK95RD333J6",
+       "value": "50 g"
+      }
+     ],
+     "images": [
+      {
+       "url": "/fotos/02_1440.webp"
+      }
+     ],
+     "calculated_price": {
+      "calculated_amount": 159,
+      "original_amount": 159,
+      "currency_code": "brl"
+     }
+    }
+   ]
+  },
+  {
+   "id": "prod_01MAYR8REQEMTADJ388HD8EH1H",
+   "handle": "serum-leve",
+   "title": "Sérum leve",
+   "subtitle": null,
+   "description": "Sérum de textura leve, que absorve rápido.\n\nFrasco de vidro verde de 30 ml com conta-gotas.",
+   "thumbnail": "/fotos/03_1440.webp",
+   "material": null,
+   "created_at": "2026-12-28T16:38:19.359Z",
+   "collection_id": null,
+   "tags": [
+    {
+     "value": "Novidade"
+    }
+   ],
+   "images": [
+    {
+     "id": "img_01MB1T7WCA06KD5FAA1SQX38AC",
+     "url": "/fotos/03_1440.webp",
+     "rank": 0
+    }
+   ],
+   "options": [
+    {
+     "id": "opt_01MAYR8REQ57FHXHRK6YMQG4H4",
+     "title": "Tamanho",
+     "values": [
+      {
+       "value": "30 ml"
+      }
+     ]
+    }
+   ],
+   "categories": [
+    {
+     "id": "pcat_01MAYR8R54N2M9QZ1BC0QPFDJN",
+     "name": "Séruns",
+     "handle": "seruns"
+    }
+   ],
+   "variants": [
+    {
+     "id": "variant_01MAYR8RP69GT6M1ESNJHF65V4",
+     "title": "30 ml",
+     "sku": "ERV-SERUM-LEVE",
+     "manage_inventory": true,
+     "allow_backorder": false,
+     "inventory_quantity": 8,
+     "options": [
+      {
+       "option_id": "opt_01MAYR8REQ57FHXHRK6YMQG4H4",
+       "value": "30 ml"
+      }
+     ],
+     "images": [
+      {
+       "url": "/fotos/03_1440.webp"
+      }
+     ],
+     "calculated_price": {
+      "calculated_amount": 139,
+      "original_amount": 139,
+      "currency_code": "brl"
+     }
+    }
+   ]
+  },
+  {
+   "id": "prod_01MAYR8REQK0FKR4PQ8CAEBB00",
+   "handle": "tonico-leve",
+   "title": "Tônico leve",
+   "subtitle": null,
+   "description": "Líquido leve para usar depois da limpeza.\n\nFrasco de 120 ml.",
+   "thumbnail": "/fotos/04_1440.webp",
+   "material": null,
+   "created_at": "2026-12-28T16:38:19.359Z",
+   "collection_id": null,
+   "tags": [
+    {
+     "value": "Novidade"
+    }
+   ],
+   "images": [
+    {
+     "id": "img_01MB1T7W77Y0ETW65R01V2GE4N",
+     "url": "/fotos/04_1440.webp",
+     "rank": 0
+    }
+   ],
+   "options": [
+    {
+     "id": "opt_01MAYR8REQ7TY1RF58TESH3P1Z",
+     "title": "Tamanho",
+     "values": [
+      {
+       "value": "120 ml"
+      }
+     ]
+    }
+   ],
+   "categories": [
+    {
+     "id": "pcat_01MAYR8R2YENS06VP9VT7JAF0Y",
+     "name": "Limpeza",
+     "handle": "limpeza"
+    }
+   ],
+   "variants": [
+    {
+     "id": "variant_01MAYR8RP67QCK1M5A4RK1SA7P",
+     "title": "120 ml",
+     "sku": "ERV-TONICO-LEVE",
+     "manage_inventory": true,
+     "allow_backorder": false,
+     "inventory_quantity": 10,
+     "options": [
+      {
+       "option_id": "opt_01MAYR8REQ7TY1RF58TESH3P1Z",
+       "value": "120 ml"
+      }
+     ],
+     "images": [
+      {
+       "url": "/fotos/04_1440.webp"
+      }
+     ],
+     "calculated_price": {
+      "calculated_amount": 99,
+      "original_amount": 99,
+      "currency_code": "brl"
+     }
+    }
+   ]
+  },
+  {
+   "id": "prod_01MAYR8REQP1ZDMFWQNRCPXFPT",
+   "handle": "creme-hidratante-leve",
+   "title": "Creme hidratante leve",
+   "subtitle": null,
+   "description": "Creme de textura leve para o dia a dia.\n\nPote de 50 g.",
+   "thumbnail": "/fotos/05_1440.webp",
+   "material": null,
+   "created_at": "2026-12-28T16:38:19.359Z",
+   "collection_id": null,
+   "tags": [],
+   "images": [
+    {
+     "id": "img_01MB1T7WMN6PW4B010H57ZQ2EX",
+     "url": "/fotos/05_1440.webp",
+     "rank": 0
+    }
+   ],
+   "options": [
+    {
+     "id": "opt_01MAYR8REQDSMQKAHHPZS0PTR7",
+     "title": "Tamanho",
+     "values": [
+      {
+       "value": "50 g"
+      }
+     ]
+    }
+   ],
+   "categories": [
+    {
+     "id": "pcat_01MAYR8R6517PKZ4BTFDMPX99N",
+     "name": "Hidratação",
+     "handle": "hidratacao"
+    }
+   ],
+   "variants": [
+    {
+     "id": "variant_01MAYR8RP7QNCPFD3Z5SC8Q5DK",
+     "title": "50 g",
+     "sku": "ERV-CREME-HIDRATANTE-LEVE",
+     "manage_inventory": true,
+     "allow_backorder": false,
+     "inventory_quantity": 15,
+     "options": [
+      {
+       "option_id": "opt_01MAYR8REQDSMQKAHHPZS0PTR7",
+       "value": "50 g"
+      }
+     ],
+     "images": [
+      {
+       "url": "/fotos/05_1440.webp"
+      }
+     ],
+     "calculated_price": {
+      "calculated_amount": 119,
+      "original_amount": 119,
+      "currency_code": "brl"
+     }
+    }
+   ]
+  },
+  {
+   "id": "prod_01MAYR8REQR7TEJP617XS9CZKC",
+   "handle": "oleo-facial",
+   "title": "Óleo facial",
+   "subtitle": null,
+   "description": "Óleo de textura leve para a rotina da noite.\n\nFrasco de 30 ml com conta-gotas.",
+   "thumbnail": "/fotos/06_1440.webp",
+   "material": null,
+   "created_at": "2026-12-28T16:38:19.359Z",
+   "collection_id": null,
+   "tags": [],
+   "images": [
+    {
+     "id": "img_01MB1T7WH1FG23NNR8F1DFC805",
+     "url": "/fotos/06_1440.webp",
+     "rank": 0
+    }
+   ],
+   "options": [
+    {
+     "id": "opt_01MAYR8REQSD21RETMKNSX3XKB",
+     "title": "Tamanho",
+     "values": [
+      {
+       "value": "30 ml"
+      }
+     ]
+    }
+   ],
+   "categories": [
+    {
+     "id": "pcat_01MAYR8R71DFJ1HFJFN8T8PPM1",
+     "name": "Óleos",
+     "handle": "oleos"
+    }
+   ],
+   "variants": [
+    {
+     "id": "variant_01MAYR8RP7ZPR3AG86Z09HMGHX",
+     "title": "30 ml",
+     "sku": "ERV-OLEO-FACIAL",
+     "manage_inventory": true,
+     "allow_backorder": false,
+     "inventory_quantity": 7,
+     "options": [
+      {
+       "option_id": "opt_01MAYR8REQSD21RETMKNSX3XKB",
+       "value": "30 ml"
+      }
+     ],
+     "images": [
+      {
+       "url": "/fotos/06_1440.webp"
+      }
+     ],
+     "calculated_price": {
+      "calculated_amount": 129,
+      "original_amount": 129,
+      "currency_code": "brl"
+     }
+    }
+   ]
+  }
+ ],
+ "product_categories": [
+  {
+   "id": "pcat_01MAYR8R2YENS06VP9VT7JAF0Y",
+   "name": "Limpeza",
+   "handle": "limpeza",
+   "description": "",
+   "rank": 0,
+   "parent_category_id": null
+  },
+  {
+   "id": "pcat_01MAYR8R54N2M9QZ1BC0QPFDJN",
+   "name": "Séruns",
+   "handle": "seruns",
+   "description": "",
+   "rank": 1,
+   "parent_category_id": null
+  },
+  {
+   "id": "pcat_01MAYR8R6517PKZ4BTFDMPX99N",
+   "name": "Hidratação",
+   "handle": "hidratacao",
+   "description": "",
+   "rank": 2,
+   "parent_category_id": null
+  },
+  {
+   "id": "pcat_01MAYR8R71DFJ1HFJFN8T8PPM1",
+   "name": "Óleos",
+   "handle": "oleos",
+   "description": "",
+   "rank": 3,
+   "parent_category_id": null
+  }
+ ],
+ "collections": [],
+ "appearance": {
+  "theme": "ervalume",
+  "colors": {
+   "primary": "#5c6c2b",
+   "accent": "#81663b",
+   "petal": "#e3e8d9",
+   "header_bg": "#f9fbf8",
+   "announcement_bg": "#523e2e"
+  },
+  "on_colors": {
+   "primary": "#ffffff",
+   "accent": "#ffffff",
+   "petal": "#111111",
+   "header_bg": "#111111",
+   "announcement_bg": "#ffffff"
+  },
+  "banners": {
+   "home-hero": [
+    {
+     "id": "home-hero-capa",
+     "alt": "Frasco de vidro verde com conta-gotas sobre pedra clara, com folhas e sombra de folhagem na parede",
+     "link": "/busca",
+     "slot": "home-hero",
+     "focal": null,
+     "image": {
+      "url": "/fotos/07_2880.webp",
+      "width": 2880,
+      "height": 1620
+     },
+     "title": "Cuidado da pele, leve como folha",
+     "active": true,
+     "ends_at": null,
+     "subtitle": "Poucos produtos, textura leve e uso simples no dia a dia.",
+     "starts_at": null,
+     "button_label": "Ver produtos",
+     "mobile_image": {
+      "url": "/fotos/08_1080.webp",
+      "width": 1080,
+      "height": 2340
+     }
+    }
+   ],
+   "home-categories": [
+    {
+     "id": "home-categories-limpeza",
+     "alt": "Limpeza",
+     "link": "/categoria/limpeza",
+     "slot": "home-categories",
+     "focal": null,
+     "image": {
+      "url": "/fotos/09_1200.webp",
+      "width": 1200,
+      "height": 1600
+     },
+     "title": "Limpeza",
+     "active": true,
+     "ends_at": null,
+     "subtitle": null,
+     "starts_at": null,
+     "button_label": null,
+     "mobile_image": null
+    },
+    {
+     "id": "home-categories-seruns",
+     "alt": "Séruns",
+     "link": "/categoria/seruns",
+     "slot": "home-categories",
+     "focal": null,
+     "image": {
+      "url": "/fotos/10_1200.webp",
+      "width": 1200,
+      "height": 1500
+     },
+     "title": "Séruns",
+     "active": true,
+     "ends_at": null,
+     "subtitle": null,
+     "starts_at": null,
+     "button_label": null,
+     "mobile_image": null
+    },
+    {
+     "id": "home-categories-hidratacao",
+     "alt": "Hidratação",
+     "link": "/categoria/hidratacao",
+     "slot": "home-categories",
+     "focal": null,
+     "image": {
+      "url": "/fotos/11_1200.webp",
+      "width": 1200,
+      "height": 1600
+     },
+     "title": "Hidratação",
+     "active": true,
+     "ends_at": null,
+     "subtitle": null,
+     "starts_at": null,
+     "button_label": null,
+     "mobile_image": null
+    },
+    {
+     "id": "home-categories-oleos",
+     "alt": "Óleos",
+     "link": "/categoria/oleos",
+     "slot": "home-categories",
+     "focal": null,
+     "image": {
+      "url": "/fotos/12_1200.webp",
+      "width": 1200,
+      "height": 1600
+     },
+     "title": "Óleos",
+     "active": true,
+     "ends_at": null,
+     "subtitle": null,
+     "starts_at": null,
+     "button_label": null,
+     "mobile_image": null
+    }
+   ],
+   "home-editorial": [
+    {
+     "id": "home-editorial-1",
+     "alt": "Óleo dourado e creme branco em discos de vidro, com um galho de folhas verdes",
+     "link": "/busca",
+     "slot": "home-editorial",
+     "focal": null,
+     "image": {
+      "url": "/fotos/13_2000.webp",
+      "width": 2000,
+      "height": 1330
+     },
+     "title": "Textura leve, uso simples",
+     "active": true,
+     "ends_at": null,
+     "subtitle": null,
+     "starts_at": null,
+     "button_label": "Conhecer a linha",
+     "mobile_image": null
+    }
+   ],
+   "home-routine": [
+    {
+     "id": "home-routine-1",
+     "alt": "Folhas verdes diante de uma parede clara com sombra de folhagem",
+     "link": null,
+     "slot": "home-routine",
+     "focal": null,
+     "image": {
+      "url": "/fotos/14_2400.webp",
+      "width": 2400,
+      "height": 1500
+     },
+     "title": "Monte a rotina",
+     "active": true,
+     "ends_at": null,
+     "subtitle": "Três passos, na ordem de uso. Tire o que você já tem em casa.",
+     "starts_at": null,
+     "button_label": "Pôr a rotina na sacola",
+     "mobile_image": null
+    }
+   ]
+  },
+  "texts": {
+   "announcement": "",
+   "home_title": "Cuidado da pele, leve como folha",
+   "home_intro": {
+    "type": "doc",
+    "content": [
+     {
+      "type": "paragraph",
+      "content": [
+       {
+        "type": "text",
+        "text": "A Ervalume faz cuidados para a pele com textura leve e uso simples no dia a dia. Poucos produtos, cada um com uma função clara."
+       }
+      ]
+     }
+    ]
+   },
+   "home_benefits": {
+    "type": "doc",
+    "content": [
+     {
+      "type": "paragraph",
+      "content": [
+       {
+        "type": "text",
+        "text": "Ingredientes naturais"
+       }
+      ]
+     },
+     {
+      "type": "paragraph",
+      "content": [
+       {
+        "type": "text",
+        "text": "Sem teste em animais"
+       }
+      ]
+     },
+     {
+      "type": "paragraph",
+      "content": [
+       {
+        "type": "text",
+        "text": "Escolhas sustentáveis"
+       }
+      ]
+     }
+    ]
+   },
+   "care": {
+    "type": "doc",
+    "content": [
+     {
+      "type": "paragraph",
+      "content": [
+       {
+        "type": "text",
+        "text": "Direito de arrependimento de 7 dias depois de receber, com devolução do valor pago, incluindo o frete."
+       }
+      ]
+     },
+     {
+      "type": "paragraph",
+      "content": [
+       {
+        "type": "text",
+        "text": "Envio para todo o Brasil. O prazo aparece no carrinho."
+       }
+      ]
+     }
+    ]
+   },
+   "footer_about": {
+    "type": "doc",
+    "content": [
+     {
+      "type": "paragraph",
+      "content": [
+       {
+        "type": "text",
+        "text": "Cuidados para a pele. Marca fictícia, criada para demonstração."
+       }
+      ]
+     }
+    ]
+   },
+   "contact_email": "",
+   "contact_whatsapp": "",
+   "contact_hours": "Segunda a sexta, das 9h às 18h",
+   "company_info": "",
+   "instagram": "",
+   "facebook": "",
+   "tiktok": ""
+  },
+  "pages": [
+   {
+    "handle": "sobre",
+    "title": "Sobre nós",
+    "body": {
+     "type": "doc",
+     "content": [
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "Conte aqui a história da sua loja."
+        }
+       ]
+      }
+     ]
+    },
+    "legal": false,
+    "is_template": false
+   },
+   {
+    "handle": "contato",
+    "title": "Fale conosco",
+    "body": {
+     "type": "doc",
+     "content": [
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "Estamos à disposição para ajudar. Use os canais abaixo."
+        }
+       ]
+      }
+     ]
+    },
+    "legal": false,
+    "is_template": false
+   },
+   {
+    "handle": "politica-de-privacidade",
+    "title": "Política de privacidade",
+    "body": {
+     "type": "doc",
+     "content": [
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "[MODELO — revise este texto com o seu jurídico antes de abrir a loja. Ele não é um texto final.]"
+        }
+       ]
+      },
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "Esta política explica quais dados pessoais coletamos, para quê, por quanto tempo os guardamos e como você pode exercer seus direitos previstos na Lei Geral de Proteção de Dados (Lei 13.709/2018)."
+        }
+       ]
+      },
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "Dados coletados: nome, e-mail, telefone, CPF e endereço, para processar pedidos, entregar produtos, emitir nota fiscal e prestar atendimento."
+        }
+       ]
+      },
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "Para falar sobre seus dados, entre em contato pelos canais da página de contato."
+        }
+       ]
+      }
+     ]
+    },
+    "legal": true,
+    "is_template": true
+   },
+   {
+    "handle": "trocas-e-devolucoes",
+    "title": "Trocas e devoluções",
+    "body": {
+     "type": "doc",
+     "content": [
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "[MODELO — revise este texto com o seu jurídico antes de abrir a loja. Ele não é um texto final.]"
+        }
+       ]
+      },
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "Compras feitas pela internet podem ser canceladas em até 7 dias corridos a partir do recebimento (art. 49 do Código de Defesa do Consumidor), com devolução integral do valor pago."
+        }
+       ]
+      },
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "Para solicitar troca ou devolução, entre em contato informando o número do pedido."
+        }
+       ]
+      }
+     ]
+    },
+    "legal": true,
+    "is_template": true
+   },
+   {
+    "handle": "termos-de-uso",
+    "title": "Termos de uso",
+    "body": {
+     "type": "doc",
+     "content": [
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "[MODELO — revise este texto com o seu jurídico antes de abrir a loja. Ele não é um texto final.]"
+        }
+       ]
+      },
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "Ao usar este site você concorda com estes termos. Preços e disponibilidade podem mudar sem aviso; o valor válido é o exibido no momento da finalização do pedido."
+        }
+       ]
+      }
+     ]
+    },
+    "legal": true,
+    "is_template": true
+   }
+  ],
+  "version": 7,
+  "published_at": "2026-12-29T21:20:25.417Z",
+  "store_name": "Ervalume",
+  "preview": false
+ }
+}

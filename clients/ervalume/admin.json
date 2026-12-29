@@ -1,0 +1,15 @@
+{
+  "name": "Ervalume",
+  "logo": "logo.svg",
+  "symbol": "simbolo.svg",
+  "language": "ptBR",
+  "colors": {
+    "primary": "#5c6c2b",
+    "primary_dark": "#46521f",
+    "background": "#f9fbf8",
+    "hover": "#eceadc",
+    "highlight": "#e4e4d8",
+    "text": "#523e2e",
+    "muted": "#6a5444"
+  }
+}

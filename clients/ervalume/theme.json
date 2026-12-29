@@ -1,0 +1,240 @@
+{
+  "$comment": "Escrito pela agência. Define o que o dono da loja pode alterar em Aparência da loja (painel). Depois de editar: npm run theme:sync -w apps/backend",
+  "theme": "ervalume",
+  "name": "Ervalume (demonstração)",
+  "colors": [
+    {
+      "key": "primary",
+      "label": "Cor principal",
+      "help": "Botões e links. Precisa ser escura o bastante para o texto branco.",
+      "default": "#5c6c2b",
+      "against": "#f9fbf8",
+      "min_contrast": 4.5
+    },
+    {
+      "key": "accent",
+      "label": "Dourado da marca",
+      "help": "Detalhes e contador da sacola. Não é usada em texto.",
+      "default": "#81663b",
+      "against": "#f9fbf8",
+      "min_contrast": 3
+    },
+    {
+      "key": "petal",
+      "label": "Pétala",
+      "help": "Faixas, círculos das categorias e marca d'água.",
+      "default": "#e3e8d9"
+    },
+    {
+      "key": "header_bg",
+      "label": "Cor da barra do navegador",
+      "help": "No celular, a cor em volta do endereço.",
+      "default": "#f9fbf8"
+    },
+    {
+      "key": "announcement_bg",
+      "label": "Fundo do aviso no topo",
+      "default": "#523e2e"
+    }
+  ],
+  "banners": [
+    {
+      "slot": "home-hero",
+      "label": "Capa da página inicial",
+      "help": "Computador: a foto ocupa o lado direito, com o texto à esquerda; deixe o produto no centro. Celular: a foto aparece em cima e o texto embaixo.",
+      "width": 2400,
+      "height": 1350,
+      "max": 1,
+      "fields": [
+        "title",
+        "subtitle",
+        "button"
+      ],
+      "mobile": {
+        "width": 1080,
+        "height": 1350
+      }
+    },
+    {
+      "slot": "home-categories",
+      "label": "Categorias com foto",
+      "help": "Uma foto em pé por categoria, diferente das fotos dos produtos. O título aparece embaixo da foto.",
+      "width": 1200,
+      "height": 1600,
+      "max": 4,
+      "fields": [
+        "title"
+      ]
+    },
+    {
+      "slot": "home-editorial",
+      "label": "Seção editorial",
+      "help": "Foto de produto em ambiente natural. O texto vem de Texto de apresentação.",
+      "width": 2000,
+      "height": 1330,
+      "max": 1,
+      "fields": [
+        "title",
+        "button"
+      ]
+    },
+    {
+      "slot": "home-routine",
+      "label": "Monte a rotina",
+      "help": "Foto ao lado dos três produtos da rotina. O preço e o total vêm do cadastro dos produtos.",
+      "width": 1600,
+      "height": 1250,
+      "max": 1,
+      "fields": [
+        "title",
+        "subtitle",
+        "button"
+      ]
+    }
+  ],
+  "texts": [
+    {
+      "key": "announcement",
+      "label": "Aviso no topo do site",
+      "help": "Uma frase curta, ex.: Frete grátis acima de R$ 199. Deixe vazio para esconder.",
+      "group": "Topo",
+      "type": "line",
+      "max": 120,
+      "default": ""
+    },
+    {
+      "key": "home_title",
+      "label": "Título da página inicial",
+      "group": "Página inicial",
+      "type": "line",
+      "max": 80,
+      "default": "Cuidado da pele, leve como folha"
+    },
+    {
+      "key": "home_intro",
+      "label": "Texto de apresentação",
+      "group": "Página inicial",
+      "type": "rich",
+      "max": 2000,
+      "default": "A Ervalume faz cuidados para a pele com textura leve e uso simples no dia a dia. Poucos produtos, cada um com uma função clara."
+    },
+    {
+      "key": "home_benefits",
+      "label": "Benefícios da capa",
+      "help": "Até 3, um por linha em branco. Só escreva o que a marca consegue comprovar.",
+      "group": "Página inicial",
+      "type": "rich",
+      "max": 200,
+      "default": "Ingredientes naturais\n\nSem teste em animais\n\nEscolhas sustentáveis"
+    },
+    {
+      "key": "care",
+      "label": "Entrega, troca e garantia (página do produto)",
+      "help": "Uma informação por linha em branco.",
+      "group": "Produto",
+      "type": "rich",
+      "max": 1200,
+      "default": "Direito de arrependimento de 7 dias depois de receber, com devolução do valor pago, incluindo o frete.\n\nEnvio para todo o Brasil. O prazo aparece no carrinho."
+    },
+    {
+      "key": "footer_about",
+      "label": "Sobre a loja (rodapé)",
+      "group": "Rodapé",
+      "type": "rich",
+      "max": 600,
+      "default": "Cuidados para a pele. Marca fictícia, criada para demonstração."
+    },
+    {
+      "key": "contact_email",
+      "label": "E-mail de atendimento",
+      "group": "Contato",
+      "type": "line",
+      "max": 120,
+      "default": ""
+    },
+    {
+      "key": "contact_whatsapp",
+      "label": "WhatsApp (com DDD)",
+      "group": "Contato",
+      "type": "line",
+      "max": 30,
+      "default": ""
+    },
+    {
+      "key": "contact_hours",
+      "label": "Horário de atendimento",
+      "group": "Contato",
+      "type": "line",
+      "max": 120,
+      "default": "Segunda a sexta, das 9h às 18h"
+    },
+    {
+      "key": "company_info",
+      "label": "Razão social e CNPJ",
+      "help": "Obrigatório pelo Código de Defesa do Consumidor (Decreto 7.962/2013).",
+      "group": "Rodapé",
+      "type": "line",
+      "max": 200,
+      "default": ""
+    },
+    {
+      "key": "instagram",
+      "label": "Instagram (endereço completo)",
+      "group": "Redes sociais",
+      "type": "line",
+      "max": 200,
+      "default": ""
+    },
+    {
+      "key": "facebook",
+      "label": "Facebook (endereço completo)",
+      "group": "Redes sociais",
+      "type": "line",
+      "max": 200,
+      "default": ""
+    },
+    {
+      "key": "tiktok",
+      "label": "TikTok (endereço completo)",
+      "group": "Redes sociais",
+      "type": "line",
+      "max": 200,
+      "default": ""
+    }
+  ],
+  "pages": [
+    {
+      "handle": "sobre",
+      "label": "Sobre nós",
+      "title": "Sobre nós",
+      "default": "Conte aqui a história da sua loja."
+    },
+    {
+      "handle": "contato",
+      "label": "Contato",
+      "title": "Fale conosco",
+      "default": "Estamos à disposição para ajudar. Use os canais abaixo."
+    },
+    {
+      "handle": "politica-de-privacidade",
+      "label": "Política de privacidade",
+      "title": "Política de privacidade",
+      "legal": true,
+      "default": "[MODELO — revise este texto com o seu jurídico antes de abrir a loja. Ele não é um texto final.]\n\nEsta política explica quais dados pessoais coletamos, para quê, por quanto tempo os guardamos e como você pode exercer seus direitos previstos na Lei Geral de Proteção de Dados (Lei 13.709/2018).\n\nDados coletados: nome, e-mail, telefone, CPF e endereço, para processar pedidos, entregar produtos, emitir nota fiscal e prestar atendimento.\n\nPara falar sobre seus dados, entre em contato pelos canais da página de contato."
+    },
+    {
+      "handle": "trocas-e-devolucoes",
+      "label": "Trocas e devoluções",
+      "title": "Trocas e devoluções",
+      "legal": true,
+      "default": "[MODELO — revise este texto com o seu jurídico antes de abrir a loja. Ele não é um texto final.]\n\nCompras feitas pela internet podem ser canceladas em até 7 dias corridos a partir do recebimento (art. 49 do Código de Defesa do Consumidor), com devolução integral do valor pago.\n\nPara solicitar troca ou devolução, entre em contato informando o número do pedido."
+    },
+    {
+      "handle": "termos-de-uso",
+      "label": "Termos de uso",
+      "title": "Termos de uso",
+      "legal": true,
+      "default": "[MODELO — revise este texto com o seu jurídico antes de abrir a loja. Ele não é um texto final.]\n\nAo usar este site você concorda com estes termos. Preços e disponibilidade podem mudar sem aviso; o valor válido é o exibido no momento da finalização do pedido."
+    }
+  ]
+}
