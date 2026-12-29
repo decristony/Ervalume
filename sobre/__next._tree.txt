@@ -1,0 +1,6 @@
+:HL["/Ervalume/_next/static/chunks/3ktnkoqc42yo_.css","style"]
+:HL["/Ervalume/_next/static/chunks/0m65d9qcb47ja.css","style"]
+:HC["/",""]
+2:[["children",{"s":"__PAGE__","h":160}]]
+1:[["children",{"s":{"n":"pagina","t":"d","k":"sobre","s":["busca","carrinho","categoria","checkout","conta","favoritos","pedido","produto"]},"h":131136,"c":"$Q2"}]]
+0:{"b":"MHUJeeeWZv2SIkVEWUnWl","t":{"t":{"s":"","h":262160,"c":"$Q1"}}}

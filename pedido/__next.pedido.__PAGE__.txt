@@ -1,0 +1,27 @@
+2:"$Sreact.fragment"
+3:"/Ervalume/_next/static/chunks/2zhlwx6m2mq7n.js"
+4:"/Ervalume/_next/static/chunks/0ba_390a42w7y.js"
+5:I[39756,["$3","$4"],"default"]
+6:I[37457,["$3","$4"],"default"]
+b:"/Ervalume/_next/static/chunks/3dsfz-tzsdqkc.js"
+c:I[61273,["$3","$4","$b"],"OrderLookup"]
+d:I[97367,["$3","$4"],"OutletBoundary"]
+e:"$Sreact.suspense"
+11:"ViewportBoundary"
+12:I[97367,["$3","$4"],"$11"]
+13:"MetadataBoundary"
+14:I[97367,["$3","$4"],"$13"]
+15:I[27201,["$3","$4"],"IconMark"]
+8:X
+8:C
+9:X
+a:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","div",null,{"className":"sf-container max-w-3xl py-12","children":[[["$","h1",null,{"className":"sf-display mb-2 text-4xl","children":"Acompanhar pedido"}],["$","p",null,{"className":"text-muted mb-8","children":"Informe o número do pedido e o e-mail usado na compra. Na demonstração, use 1038 e cliente@exemplo.com."}]],["$","$Lc",null,{}]]}],[["$","script","script-0",{"src":"/Ervalume/_next/static/chunks/3dsfz-tzsdqkc.js","async":true}]],["$","$Ld",null,{"children":["$","$e",null,{"name":"Next.MetadataOutlet","children":"$@f"}]}]]}],"p":"$@10","v":null,"s":"$9"}}]]
+1:[["children",{"s":"pedido","h":64,"d":{"r":["$","$2","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@7","v":"$8","s":"$9"},"c":"$Qa"}]]
+0:{"t":{"t":{"s":"","h":16,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L12",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#f9fbf8"}]]}],["$","$L14",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$e",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Acompanhar pedido | Ervalume"}],["$","link","1",{"rel":"manifest","href":"/Ervalume/manifest.webmanifest"}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","meta","3",{"name":"mobile-web-app-capable","content":"yes"}],["$","meta","4",{"name":"apple-mobile-web-app-title","content":"Ervalume"}],["$","meta","5",{"name":"apple-mobile-web-app-status-bar-style","content":"default"}],["$","meta","6",{"property":"og:title","content":"Acompanhar pedido | Ervalume"}],["$","meta","7",{"property":"og:site_name","content":"Ervalume"}],["$","meta","8",{"property":"og:locale","content":"pt_BR"}],["$","meta","9",{"property":"og:type","content":"website"}],["$","meta","10",{"name":"twitter:card","content":"summary"}],["$","meta","11",{"name":"twitter:title","content":"Acompanhar pedido | Ervalume"}],["$","link","12",{"rel":"icon","href":"/Ervalume/icones/aba.png"}],["$","link","13",{"rel":"apple-touch-icon","href":"/Ervalume/icones/180.png"}],["$","$L15","14",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@16","v":null,"s":"$9"}},"u":"$@17","b":"MHUJeeeWZv2SIkVEWUnWl"}
+f:null
+17:true
+9:300
+9:C
+7:"$undefined"
+16:"$undefined"
+10:"$undefined"
