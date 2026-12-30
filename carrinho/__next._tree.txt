@@ -1,6 +1,6 @@
 :HL["/Ervalume/_next/static/chunks/3ktnkoqc42yo_.css","style"]
-:HL["/Ervalume/_next/static/chunks/2e3a9a1qhc9vo.css","style"]
+:HL["/Ervalume/_next/static/chunks/1t2n_y0xg3c1a.css","style"]
 :HC["/",""]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"carrinho","h":64,"c":"$Q2"}]]
-0:{"b":"oMXI6FAj78Xly5tXcjEFT","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
+0:{"b":"xVn3d-REVjerkzQN0PDnA","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
