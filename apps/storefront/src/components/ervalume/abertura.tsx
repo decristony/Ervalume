@@ -1,18 +1,28 @@
-import { LogoErvalume } from "@/themes/ervalume/logo"
+import { LogoEmCamadas } from "@/themes/ervalume/logo"
 
 /**
- * Tela de abertura: o broto abre, um anel de luz passa em volta, as letras se esticam e a loja aparece por uma janela em forma de folha.
- * Só na primeira página da visita. É CSS puro: não espera nada carregar e sai sozinha mesmo sem JavaScript.
+ * Mostra o broto fechado até a loja estar desenhada: página carregada, letras prontas e quatro quadros seguidos sem engasgo, no máximo 2,8 s.
+ * Sem JavaScript, data-espera nunca existe e a abertura toca direto.
+ */
+const ESPERA = `(function(){var h=document.documentElement,d=h.dataset;function fim(){if(!d.espera)return;delete d.espera;setTimeout(function(){d.chegou="1"},4500)}
+try{if(sessionStorage.evAbriu){d.visto="1";d.chegou="1";return}sessionStorage.evAbriu="1"}catch(e){}
+d.espera="1";setTimeout(fim,2800);addEventListener("load",function(){(document.fonts?document.fonts.ready:Promise.resolve()).then(function(){var n=0,u=0;requestAnimationFrame(function q(t){n=u&&t-u<40?n+1:0;u=t;n>3?fim():requestAnimationFrame(q)})})})})()`
+
+/**
+ * Tela de abertura: o broto abre, um anel de luz passa em volta, as letras se esticam e duas metades de folha se afastam para mostrar a loja.
+ * Só na primeira página da visita. É CSS puro e sai sozinha mesmo sem JavaScript.
+ * Cada peça é uma camada própria que só muda transform e opacity: assim a placa de vídeo anima sozinha e nada trava enquanto a loja carrega.
+ * data-chegou desliga as entradas da capa depois da chegada: voltar ao início não apaga o botão de novo.
  */
 export function Abertura() {
   return (
     <>
-      <script dangerouslySetInnerHTML={{ __html: 'try{sessionStorage.evAbriu?document.documentElement.dataset.visto="1":sessionStorage.evAbriu="1"}catch{}' }} />
+      <script dangerouslySetInnerHTML={{ __html: ESPERA }} />
       <div className="ev-abre" aria-hidden="true">
-        <div className="ev-abre-fundo"><i /></div>
+        <i className="ev-abre-lado" /><i className="ev-abre-lado" />
         <div className="ev-abre-marca">
-          <svg className="ev-abre-anel" viewBox="0 0 200 200"><circle cx="100" cy="100" r="92" pathLength="1" /><circle cx="104" cy="97" r="82" pathLength="1" /></svg>
-          <LogoErvalume />
+          <i className="ev-abre-anel" /><i className="ev-abre-anel" />
+          <LogoEmCamadas />
         </div>
       </div>
     </>

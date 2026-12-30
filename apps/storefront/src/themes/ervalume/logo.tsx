@@ -40,3 +40,17 @@ export function LogoErvalume({ className = "" }: { className?: string }) {
     </svg>
   )
 }
+
+/** A mesma logo com cada peça em um desenho separado, para a tela de abertura animar sem travar. */
+export function LogoEmCamadas() {
+  const caixa = { viewBox: "0 18 458 85", focusable: false } as const
+  return (
+    <div className="ev-camadas">
+      <svg {...caixa}><path fill="currentColor" d={ESQUERDA} /></svg>
+      <svg {...caixa}><path fill="currentColor" d={DIREITA} /></svg>
+      <svg {...caixa}><path transform="translate(129.3 101)" fill="var(--broto-menor, #3f5a22)" d={FOLHA_MENOR} /></svg>
+      <svg {...caixa}><path transform="translate(129.3 101)" fill="var(--broto-maior, #6f8f35)" d={FOLHA_MAIOR} /></svg>
+      <svg {...caixa}><path transform="translate(129.3 101)" d={VEIOS} fill="none" stroke="var(--broto-veio, #eef3e0)" strokeWidth="2" strokeLinecap="round" /></svg>
+    </div>
+  )
+}

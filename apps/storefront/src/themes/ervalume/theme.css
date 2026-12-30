@@ -316,10 +316,11 @@
   .ev-vivo-vidro { position: absolute; z-index: -1; inset: 0; overflow: hidden; border-radius: inherit; background: linear-gradient(180deg, rgb(226 244 164 / .94), rgb(180 217 84 / .92) 52%, rgb(141 188 48 / .94)); box-shadow: inset 0 2px 1px rgb(255 255 255 / .95), inset 0 0 0 1.5px rgb(255 255 255 / .5), inset 0 -14px 20px -10px rgb(70 116 8 / .6), inset 0 14px 22px -12px rgb(255 255 255 / .8), 0 24px 38px -18px rgb(84 132 14 / .85), 0 0 46px -6px rgb(196 236 96 / .75); }
   .ev-vivo-vidro::before { content: ""; position: absolute; right: -6%; top: -70%; width: 88%; aspect-ratio: 740 / 330; background: url("/ervalume/folha.webp") center / 100% 100% no-repeat; opacity: .34; filter: blur(1.5px) saturate(1.2); rotate: -8deg; mix-blend-mode: multiply; transition: translate 1s var(--sai), rotate 1s var(--sai); }
   .ev-vivo-vidro::after { content: ""; position: absolute; top: 5px; left: 24px; right: 24px; height: 34%; border-radius: 99px; background: linear-gradient(rgb(255 255 255 / .85), rgb(255 255 255 / .05)); filter: blur(1.5px); }
-  .ev-vivo-vidro b { position: absolute; inset: 0; translate: -110% 0; background: linear-gradient(105deg, transparent 36%, rgb(255 255 255 / .85) 50%, transparent 64%); filter: blur(5px); }
+  .ev-vivo-vidro b { position: absolute; inset: 0; translate: -110% 0; background: linear-gradient(105deg, transparent 36%, rgb(255 255 255 / .85) 50%, transparent 64%); }
   .ev-vivo-seta { display: grid; place-items: center; width: 58px; height: 58px; border-radius: 50%; background: radial-gradient(circle at 34% 24%, #fff, rgb(255 255 255 / .82) 42%, rgb(240 250 214 / .74)); box-shadow: inset 0 0 0 1px #fff, inset 0 -7px 12px -5px rgb(128 172 44 / .6), 0 6px 14px -4px rgb(60 96 6 / .6); transition: scale .5s var(--mola); }
   .ev-vivo-seta svg { width: 26px; height: 26px; fill: none; stroke: #2d480c; stroke-width: 2.1; stroke-linecap: round; stroke-linejoin: round; transition: translate .5s var(--mola); }
-  .ev-vivo:is(:hover, :focus-visible) { --abre: 1; translate: 0 -3px; }
+  .ev-vivo:is(:hover, :focus-visible) { --abre: 1; }
+  @media (hover: hover) { .ev-vivo:hover { translate: 0 -3px; } }
   .ev-vivo:is(:hover, :focus-visible) .ev-vivo-seta { scale: 1.06; }
   .ev-vivo:is(:hover, :focus-visible) .ev-vivo-seta svg { translate: 4px 0; }
   .ev-vivo:is(:hover, :focus-visible) .ev-vivo-vidro::before { translate: -9% 6%; rotate: 2deg; }
@@ -327,12 +328,13 @@
 
   /* Tela de abertura */
   .ev-abre { position: fixed; inset: 0; z-index: 100; display: none; pointer-events: none; }
-  .ev-abre-fundo { position: absolute; inset: 0; overflow: hidden; background: radial-gradient(70% 60% at 50% 48%, #dce7c4, #bccd98 100%); }
-  .ev-abre-fundo i { position: absolute; top: -5%; left: -4%; width: max(64vw, 620px); aspect-ratio: 15 / 11; background: url("/ervalume/copa.webp") 0 0 / 100% 100% no-repeat; opacity: .5; }
-  .ev-abre-marca { position: relative; width: min(74vw, 460px); }
-  .ev-abre-marca > svg:last-child { display: block; width: 100%; overflow: visible; }
-  .ev-abre-anel { position: absolute; top: 50%; left: 50%; width: 146%; translate: -50% -50%; overflow: visible; fill: none; stroke: #fff; stroke-width: 3.4; filter: blur(3px) drop-shadow(0 0 9px #fff) drop-shadow(0 0 26px rgb(255 255 255 / .9)); }
-  .ev-abre-anel circle { stroke-dasharray: 1; stroke-dashoffset: 1; }
+  .ev-abre-lado { position: absolute; top: -50%; left: 0; width: 64%; height: 200%; border-radius: 0 62% 62% 0 / 0 50% 50% 0; background: #bccd98 radial-gradient(70% 60% at 50% 48%, #dce7c4, #bccd98) 0 50% / 156.25% 50% no-repeat; will-change: transform; }
+  .ev-abre-lado + .ev-abre-lado { left: auto; right: 0; border-radius: 62% 0 0 62% / 50% 0 0 50%; background-position: 100% 50%; }
+  .ev-abre-marca { position: relative; width: min(62vw, 460px); will-change: transform, opacity; }
+  .ev-camadas { position: relative; aspect-ratio: 458 / 85; }
+  .ev-camadas svg { position: absolute; inset: 0; display: block; width: 100%; height: 100%; overflow: visible; will-change: transform, opacity; }
+  .ev-abre-anel { position: absolute; top: 50%; left: 50%; width: 150%; aspect-ratio: 1; margin: -75% 0 0 -75%; border-radius: 50%; background: radial-gradient(closest-side, transparent 72%, rgb(255 255 255 / .34) 82%, #fff 87.5%, rgb(255 255 255 / .34) 92%, transparent); will-change: transform, opacity; }
+  .ev-abre-anel + .ev-abre-anel { width: 132%; margin: -66% 0 0 -64%; opacity: .7; }
 
   /* Folhas reais, presas pela base */
   .ev-folhagem { position: absolute; inset: 0; z-index: 1; overflow: hidden; pointer-events: none; }
@@ -364,7 +366,7 @@
   .ev-capa-foto img { object-position: 50% 50%; }
   .ev-luz { position: absolute; inset: -20%; background: linear-gradient(112deg, transparent 30%, rgb(255 252 220 / .34) 38%, transparent 44%, transparent 50%, rgb(255 252 220 / .24) 56%, transparent 64%); }
   .ev-capa-texto { position: relative; z-index: 2; display: flex; flex-direction: column; justify-content: space-between; align-items: start; height: clamp(560px, 100svh, 900px); padding-block: calc(var(--topo) + 16px) 98px; }
-  .ev-capa-titulo { font-size: clamp(42px, 13.4vw, 60px); line-height: .94; }
+  .ev-capa-titulo { max-width: 5.4em; font-size: clamp(42px, 13.4vw, 60px); line-height: .94; }
   .ev-mao { display: block; width: max-content; margin-top: .02em; color: #48691c; font-family: var(--font-mao), cursive; font-size: 1.26em; font-weight: 700; letter-spacing: 0; line-height: .92; }
   .ev-capa-convite { display: grid; gap: 14px; width: 100%; padding: 18px; border-radius: 30px; background: var(--gel-claro); backdrop-filter: blur(18px) saturate(1.6); box-shadow: var(--gel-borda), 0 26px 50px -26px rgb(40 58 20 / .7); }
   .ev-capa-convite p { padding-inline: 4px; font-size: 16px; font-weight: 500; line-height: 1.4; }
@@ -670,33 +672,40 @@
     .ev-folhagem span { transition: transform 1.1s var(--sai); }
     .ev-folhagem i { animation: ev-balanca var(--t) var(--a) ease-in-out infinite alternate paused; }
     .ev-folhagem[data-viva] i { animation-play-state: running; }
-    .ev-vivo-folhas i { animation: ev-brota 1s 1s var(--mola) backwards; }
-    .ev-vivo-folhas i:nth-child(2) { animation-delay: 1.12s; }
-    .ev-vivo-folhas i:nth-child(3) { animation-delay: 1.24s; }
-    .ev-vivo-vidro b { animation: ev-luz-passa 5s 2.4s ease-in-out infinite; }
+    &:not([data-chegou]) .ev-vivo-folhas i { animation: ev-brota .9s 2.2s var(--mola) backwards; }
+    &:not([data-chegou]) .ev-vivo-folhas i:nth-child(2) { animation-delay: 2.3s; }
+    &:not([data-chegou]) .ev-vivo-folhas i:nth-child(3) { animation-delay: 2.4s; }
+    .ev-vivo-vidro b { animation: ev-luz-passa 5s 3.4s ease-in-out infinite; }
     .ev-luz { animation: ev-passeia 11s ease-in-out infinite alternate; }
     .ev-ceu i { animation: ev-copa 13s ease-in-out infinite alternate; }
     .ev-ceu i + i { animation-duration: 17s; animation-delay: -6s; }
     .ev-copa i { animation: ev-copa 15s -4s ease-in-out infinite alternate; }
     .ev-grade > li { animation: ev-cartao .55s calc(var(--i, 0) * 45ms) var(--sai) backwards; }
     /* Abertura: broto, anel de luz, letras, e a loja aparece por uma janela em forma de folha */
-    .ev-abre { display: grid; place-items: center; animation: ev-some .01s 2.95s forwards; }
-    .ev-abre-fundo { animation: ev-janela .85s 2.05s cubic-bezier(.6, 0, .3, 1) both; }
-    .ev-abre-fundo i { animation: ev-copa 4s ease-in-out both; }
-    .ev-abre-marca { animation: ev-marca-sai .45s 1.95s ease-in both; }
-    .ev-abre-anel { animation: ev-pulsa .62s .5s ease-in-out infinite alternate; }
-    .ev-abre-anel circle { animation: ev-risca 1.15s .55s cubic-bezier(.5, 0, .2, 1) forwards; }
-    .ev-abre-anel circle + circle { animation-delay: .72s; }
-    :is(.ev-abre, [data-visto] .bt-header) .ev-logo { animation: ev-logo-lugar .9s .75s var(--sai) backwards; }
-    :is(.ev-abre, [data-visto] .bt-header) .ev-broto-menor { animation: ev-abre-menor 1s .1s var(--mola) backwards; }
-    :is(.ev-abre, [data-visto] .bt-header) .ev-broto-maior { animation: ev-abre-maior 1s .2s var(--mola) backwards; }
-    :is(.ev-abre, [data-visto] .bt-header) .ev-broto > path:last-child { animation: ev-surge .4s .7s backwards; }
-    :is(.ev-abre, [data-visto] .bt-header) .ev-logo-esq { transform-origin: 104px 0; animation: ev-estica .85s .8s var(--sai) backwards; }
-    :is(.ev-abre, [data-visto] .bt-header) .ev-logo-dir { transform-origin: 164px 0; animation: ev-estica .95s .85s var(--sai) backwards; }
-    .ev-capa .ev-folhagem { animation: ev-chega 1.6s var(--sai) backwards; }
-    .ev-capa-titulo { animation: ev-foca .9s .1s var(--sai) backwards; }
-    .ev-capa-convite { animation: ev-gota .9s .35s var(--mola) backwards; }
-    .ev-beneficios { animation: ev-gota .9s .55s var(--mola) backwards; }
+    &[data-espera] * { animation-play-state: paused !important; }
+    .ev-abre { display: grid; place-items: center; animation: ev-some .01s 2.75s forwards; }
+    .ev-abre-lado { animation: ev-metade-esq .85s 1.85s cubic-bezier(.6, 0, .3, 1) both; }
+    .ev-abre-lado + .ev-abre-lado { animation-name: ev-metade-dir; }
+    .ev-abre-marca { animation: ev-marca-sai .4s 1.75s ease-in both; }
+    .ev-abre-anel { animation: ev-anel 1.7s .3s ease-in-out both; }
+    .ev-abre-anel + .ev-abre-anel { animation-delay: .45s; }
+    .ev-camadas { animation: ev-logo-meio .8s .4s var(--sai) backwards; }
+    .ev-camadas svg { animation: ev-estica .7s .5s var(--sai) backwards; }
+    .ev-camadas svg:nth-child(1) { transform-origin: 22.7% 50%; }
+    .ev-camadas svg:nth-child(2) { transform-origin: 35.8% 50%; }
+    .ev-camadas svg:nth-child(n + 3) { transform-origin: 28.23% 97.65%; }
+    .ev-camadas svg:nth-child(3) { animation: ev-botao-menor .8s .05s var(--mola) backwards; }
+    .ev-camadas svg:nth-child(4) { animation: ev-botao-maior .8s .12s var(--mola) backwards; }
+    .ev-camadas svg:nth-child(5) { animation: ev-surge .35s .55s backwards; }
+    [data-visto] .bt-header .ev-logo { animation: ev-logo-lugar .9s .75s var(--sai) backwards; }
+    [data-visto] .bt-header .ev-broto-menor { animation: ev-abre-menor 1s .1s var(--mola) backwards; }
+    [data-visto] .bt-header .ev-broto-maior { animation: ev-abre-maior 1s .2s var(--mola) backwards; }
+    [data-visto] .bt-header .ev-broto > path:last-child { animation: ev-surge .4s .7s backwards; }
+    [data-visto] .bt-header .ev-logo-esq { transform-origin: 104px 0; animation: ev-estica .85s .8s var(--sai) backwards; }
+    [data-visto] .bt-header .ev-logo-dir { transform-origin: 164px 0; animation: ev-estica .95s .85s var(--sai) backwards; }
+    &:not([data-chegou]) .ev-capa .ev-folhagem { animation: ev-chega 1.6s var(--sai) backwards; }
+    &:not([data-chegou]) .ev-capa-titulo { animation: ev-foca .9s .1s var(--sai) backwards; }
+    &:not([data-chegou]) .ev-beneficios { animation: ev-gota .9s .55s var(--mola) backwards; }
     @supports (animation-timeline: view()) {
       :is(.ev-editorial-foto, .ev-rotina-foto) img { animation: ev-assenta linear both; animation-timeline: view(); animation-range: entry 0% cover 60%; }
       :is(.ev-editorial-texto, .ev-rotina-painel) { animation: ev-sobe linear both; animation-timeline: view(); animation-range: entry 0% entry 60%; }
@@ -710,16 +719,19 @@
 @keyframes ev-gota { from { opacity: 0; transform: translateY(26px) scale(.9, 1.12); } }
 @keyframes ev-geleia { 30% { scale: 1.08 .86; } 55% { scale: .95 1.08; } 78% { scale: 1.02 .98; } }
 @keyframes ev-some { to { visibility: hidden; } }
-@keyframes ev-janela { from { clip-path: polygon(evenodd, 0 0, 100% 0, 100% 100%, 0 100%, 0 0, calc(50% + 0.00vmax) calc(50% + 0.00vmax), calc(50% + 0.00vmax) calc(50% + 0.00vmax), calc(50% + 0.00vmax) calc(50% + 0.00vmax), calc(50% + 0.00vmax) calc(50% + 0.00vmax), calc(50% + 0.00vmax) calc(50% + 0.00vmax), calc(50% + 0.00vmax) calc(50% + 0.00vmax), calc(50% + 0.00vmax) calc(50% + 0.00vmax), calc(50% + 0.00vmax) calc(50% + 0.00vmax), calc(50% + 0.00vmax) calc(50% + 0.00vmax), calc(50% + 0.00vmax) calc(50% + 0.00vmax), calc(50% + 0.00vmax) calc(50% + 0.00vmax), calc(50% + 0.00vmax) calc(50% + 0.00vmax), calc(50% + 0.00vmax) calc(50% + 0.00vmax), calc(50% + 0.00vmax) calc(50% + 0.00vmax), calc(50% + 0.00vmax) calc(50% + 0.00vmax), calc(50% + 0.00vmax) calc(50% + 0.00vmax), calc(50% + 0.00vmax) calc(50% + 0.00vmax), calc(50% + 0.00vmax) calc(50% + 0.00vmax), calc(50% + 0.00vmax) calc(50% + 0.00vmax), calc(50% + 0.00vmax) calc(50% + 0.00vmax), calc(50% + 0.00vmax) calc(50% + 0.00vmax), calc(50% + 0.00vmax) calc(50% + 0.00vmax), calc(50% + 0.00vmax) calc(50% + 0.00vmax), calc(50% + 0.00vmax) calc(50% + 0.00vmax), calc(50% + 0.00vmax) calc(50% + 0.00vmax), calc(50% + 0.00vmax) calc(50% + 0.00vmax), calc(50% + 0.00vmax) calc(50% + 0.00vmax), calc(50% + 0.00vmax) calc(50% + 0.00vmax), calc(50% + 0.00vmax) calc(50% + 0.00vmax)); } to { clip-path: polygon(evenodd, 0 0, 100% 0, 100% 100%, 0 100%, 0 0, calc(50% + -74.36vmax) calc(50% + 139.86vmax), calc(50% + -47.07vmax) calc(50% + 128.74vmax), calc(50% + -21.20vmax) calc(50% + 116.87vmax), calc(50% + 2.52vmax) calc(50% + 103.85vmax), calc(50% + 23.51vmax) calc(50% + 89.39vmax), calc(50% + 41.35vmax) calc(50% + 73.24vmax), calc(50% + 55.78vmax) calc(50% + 55.29vmax), calc(50% + 66.75vmax) calc(50% + 35.49vmax), calc(50% + 74.37vmax) calc(50% + 13.92vmax), calc(50% + 78.93vmax) calc(50% + -9.29vmax), calc(50% + 80.86vmax) calc(50% + -33.89vmax), calc(50% + 80.71vmax) calc(50% + -59.60vmax), calc(50% + 79.12vmax) calc(50% + -86.07vmax), calc(50% + 76.78vmax) calc(50% + -112.95vmax), calc(50% + 74.36vmax) calc(50% + -139.86vmax), calc(50% + 50.71vmax) calc(50% + -126.81vmax), calc(50% + 27.11vmax) calc(50% + -113.73vmax), calc(50% + 4.27vmax) calc(50% + -100.24vmax), calc(50% + -17.12vmax) calc(50% + -85.99vmax), calc(50% + -36.44vmax) calc(50% + -70.63vmax), calc(50% + -53.13vmax) calc(50% + -53.88vmax), calc(50% + -66.75vmax) calc(50% + -35.49vmax), calc(50% + -77.03vmax) calc(50% + -15.33vmax), calc(50% + -83.84vmax) calc(50% + 6.68vmax), calc(50% + -87.25vmax) calc(50% + 30.49vmax), calc(50% + -87.51vmax) calc(50% + 55.98vmax), calc(50% + -85.03vmax) calc(50% + 82.93vmax), calc(50% + -80.41vmax) calc(50% + 111.01vmax), calc(50% + -74.36vmax) calc(50% + 139.86vmax)); } }
+@keyframes ev-metade-esq { to { transform: translateX(-112%) rotate(-9deg); } }
+@keyframes ev-metade-dir { to { transform: translateX(112%) rotate(9deg); } }
 @keyframes ev-marca-sai { to { opacity: 0; transform: scale(1.12); } }
-@keyframes ev-pulsa { from { opacity: .5; scale: .97; } to { opacity: 1; scale: 1.035; } }
+@keyframes ev-anel { from { opacity: 0; transform: scale(.7); } 35% { opacity: 1; transform: scale(1.03); } 60% { opacity: .5; transform: scale(.98); } to { opacity: 1; transform: scale(1.05); } }
 @keyframes ev-brota { from { scale: 0; rotate: calc(var(--g) - 70deg); } }
 @keyframes ev-luz-passa { 0%, 62% { translate: -110% 0; } 100% { translate: 110% 0; } }
-@keyframes ev-risca { to { stroke-dashoffset: 0; } }
 @keyframes ev-copa { from { transform: rotate(-1.4deg); } to { transform: rotate(2deg) scale(1.03); } }
 @keyframes ev-cartao { from { opacity: 0; transform: translateY(22px) scale(.96); } }
 @keyframes ev-abre-menor { from { transform: rotate(42deg) scale(.05); } }
 @keyframes ev-abre-maior { from { transform: rotate(-34deg) scale(.05); } }
+@keyframes ev-botao-menor { from { transform: rotate(26deg) scale(1.25); } }
+@keyframes ev-botao-maior { from { transform: rotate(-20deg) scale(1.25); } }
+@keyframes ev-logo-meio { from { transform: translateX(21.8%); } }
 @keyframes ev-surge { from { opacity: 0; } }
 @keyframes ev-estica { from { transform: scaleX(0); opacity: 0; } 40% { opacity: 1; } }
 @keyframes ev-logo-lugar { from { transform: translateX(96px); } }
@@ -727,7 +739,7 @@
 @keyframes ev-sobe { from { transform: translateY(54px) scale(.95, 1.04); } to { transform: none; } }
 @media (min-width: 768px) and (max-width: 1023px) { [data-theme="ervalume"] { .bt-bar { gap: 4px; } .bt-nav a { padding-inline: 8px; font-size: 15px; } } }
 /* Celular: barras fixas em gel encorpado, sem desfoque recalculado a cada rolagem */
-@media (max-width: 767px) { [data-theme="ervalume"] :is(.bt-bar, .bt-dock, .sf-buybar) { background: linear-gradient(165deg, rgb(250 252 243 / .96), rgb(217 232 180 / .95)); backdrop-filter: none; box-shadow: inset 0 0 0 1.5px rgb(255 255 255 / .8), 0 10px 20px -10px rgb(40 58 20 / .4); } }
+@media (max-width: 767px) { [data-theme="ervalume"] :is(.bt-bar, .bt-dock, .sf-buybar, .ev-capa-convite) { background: linear-gradient(165deg, rgb(250 252 243 / .96), rgb(217 232 180 / .95)); backdrop-filter: none; box-shadow: inset 0 0 0 1.5px rgb(255 255 255 / .8), 0 10px 20px -10px rgb(40 58 20 / .4); } }
 @media (prefers-reduced-motion: reduce) { [data-theme="ervalume"] .ev-broto > * { transition: none; } }
 /* Caixa de aceite: folha de gel que se enche ao marcar */
 [data-theme="ervalume"] main input[type="checkbox"]:not(.ev-caixa) { appearance: none; flex: none; display: grid; place-items: center; width: 26px; height: 26px; border: 1.5px solid #6c7a58; border-radius: 9px 9px 9px 3px; background: #fff; cursor: pointer; }
